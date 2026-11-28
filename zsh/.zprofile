@@ -24,7 +24,7 @@ export HOMEBREW_NO_ANALYTICS=1
 export DENO_INSTALL="$HOME/.deno"
 [ -d "$DENO_INSTALL" ] && export PATH="$DENO_INSTALL/bin:$PATH"
 
-export QT_QPA_PLATFORMTHEME=qt5ct
+export QT_QPA_PLATFORMTHEME=qt6ct
 
 command -v go &> /dev/null && export PATH="$(go env GOPATH)/bin:$PATH"
 
