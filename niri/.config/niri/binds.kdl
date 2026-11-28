@@ -2,35 +2,35 @@ binds {
     Mod+Slash { show-hotkey-overlay; }
 
     // Application launch keybinds
-    Mod+Return hotkey-overlay-title="Open a Terminal: ghostty" { spawn "uwsm" "app" "--" "ghostty"; }
-    Mod+B hotkey-overlay-title="Open a Browser: Zen" { spawn "uwsm" "app" "--" "zen-browser"; }
-    Mod+V hotkey-overlay-title="Clipboard history" { spawn "uwsm" "app" "--" "clipman" "pick" "--tool=rofi"; }
+    Mod+Return hotkey-overlay-title="Open a Terminal: ghostty" { spawn "kitty"; }
+    Mod+B hotkey-overlay-title="Open a Browser: Zen" { spawn "librewolf"; }
+    Mod+V hotkey-overlay-title="Clipboard history" { spawn "clipman" "pick" "--tool=rofi"; }
     Mod+N hotkey-overlay-title="Open Control Center" { spawn "qs" "-c" "mirge" "ipc" "call" "controls" "toggle"; }
-    Mod+S hotkey-overlay-title="Connectivity..." { spawn "uwsm" "app" "--" "wlr-which-key" "-k" "s"; }
-    Mod+C hotkey-overlay-title="Warp mouse cursor..." { spawn "uwsm" "app" "--" "wlr-which-key" "-k" "c"; }
+    Mod+S hotkey-overlay-title="Connectivity..." { spawn "wlr-which-key" "-k" "s"; }
+    Mod+C hotkey-overlay-title="Warp mouse cursor..." { spawn "wlr-which-key" "-k" "c"; }
 
     // Launcher keybinds
-    Mod+D hotkey-overlay-title="Run an Application: rofi" { spawn "uwsm" "app" "--" "rofi" "-show" "combi"; }
-    Mod+R hotkey-overlay-title="Run an Application: walker" { spawn "uwsm" "app" "--" "walker"; }
+    Mod+D hotkey-overlay-title="Run an Application: rofi combi" { spawn "rofi" "-show" "combi"; }
+    Mod+R hotkey-overlay-title="Run an Application: rofi drun" { spawn "rofi" "-show" "drun"; }
 
     // Compositor keybinds
-    Mod+Ctrl+Q hotkey-overlay-title="Exit niri" { spawn "uwsm" "stop"; }
+    Mod+Ctrl+Q hotkey-overlay-title="Exit niri" { quit; }
     Ctrl+Alt+Delete hotkey-overlay-title="System actions..." { spawn "wlogout"; }
-    Mod+Ctrl+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "uwsm" "app" "--" "swaylock"; }
-    Mod+Ctrl+R hotkey-overlay-title="Restart shell..." { spawn "uwsm" "app" "--" "wlr-which-key" "-k" "r"; }
+    Mod+Ctrl+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
+    Mod+Ctrl+R hotkey-overlay-title="Restart shell..." { spawn "wlr-which-key" "-k" "r"; }
 
     // Volume buttons
-    XF86AudioRaiseVolume     allow-when-locked=true { spawn "swayosd-client" "--output-volume" "raise"; }
-    XF86AudioLowerVolume     allow-when-locked=true { spawn "swayosd-client" "--output-volume" "lower"; }
-    XF86AudioMute            allow-when-locked=true { spawn "swayosd-client" "--output-volume" "mute-toggle"; }
-    XF86AudioMicMute         allow-when-locked=true { spawn "swayosd-client" "--input-volume" "mute-toggle"; }
-    Alt+XF86AudioRaiseVolume allow-when-locked=true { spawn "swayosd-client" "--input-volume" "raise"; }
-    Alt+XF86AudioLowerVolume allow-when-locked=true { spawn "swayosd-client" "--input-volume" "lower"; }
-    Alt+XF86AudioMute        allow-when-locked=true { spawn "swayosd-client" "--input-volume" "mute-toggle"; }
+    XF86AudioRaiseVolume     allow-when-locked=true { spawn "wpctl" "set-volume" "-l" "1.0" "@DEFAULT_AUDIO_SINK@" "5%+"; }
+    XF86AudioLowerVolume     allow-when-locked=true { spawn "wpctl" "set-volume" "-l" "1.0" "@DEFAULT_AUDIO_SINK@" "5%-"; }
+    XF86AudioMute            allow-when-locked=true { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SINK@" "toggle"; }
+    XF86AudioMicMute         allow-when-locked=true { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SOURCE@" "toggle"; }
+    Alt+XF86AudioRaiseVolume allow-when-locked=true { spawn "wpctl" "set-volume" "-l" "1.0" "@DEFAULT_AUDIO_SOURCE@" "5%+"; }
+    Alt+XF86AudioLowerVolume allow-when-locked=true { spawn "wpctl" "set-volume" "-l" "1.0" "@DEFAULT_AUDIO_SOURCE@" "5%-"; }
+    Alt+XF86AudioMute        allow-when-locked=true { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SOURCE@" "toggle"; }
 
     // Brightness buttons
-    XF86MonBrightnessUp allow-when-locked=true { spawn "swayosd-client" "--brightness" "raise"; }
-    XF86MonBrightnessDown allow-when-locked=true { spawn "swayosd-client" "--brightness" "lower"; }
+    XF86MonBrightnessUp allow-when-locked=true { spawn "brightnessctl" "set" "+5%"; }
+    XF86MonBrightnessDown allow-when-locked=true { spawn "brightnessctl" "set" "5%-"; }
 
     // Media buttons
     XF86AudioPlay        allow-when-locked=true { spawn "playerctl" "play-pause"; }

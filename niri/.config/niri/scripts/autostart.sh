@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-dbus-update-activation-environment --systemd --all
-systemctl --user import-environment QT_QPA_PLATFORMTHEME
+dbus-update-activation-environment --all
 "$(dirname "$0")/start_shell.sh"
-uwsm app -- udiskie -t --appindicator &
+udiskie -t --appindicator &
+dex -a

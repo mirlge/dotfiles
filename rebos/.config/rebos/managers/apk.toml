@@ -1,0 +1,10 @@
+add = "doas apk add #:?"
+remove = "doas apk del #:?"
+upgrade = "doas apk upgrade --update-cache"
+
+plural_name = "APK packages"
+
+hook_name = "apk"
+
+[config]
+many_args = true

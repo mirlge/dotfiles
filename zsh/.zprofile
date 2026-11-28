@@ -36,6 +36,6 @@ case ":$PATH:" in
 esac
 # pnpm end
 
-if [[ "$TERM" == "linux" ]] && command -v uwsm &> /dev/null && uwsm check may-start && uwsm select; then
-	exec systemd-cat -t uwsm_start uwsm start default
+if [[ "$TERM" == "linux" && "$TTY" == /dev/tty1 ]]; then
+	exec /usr/bin/dbus-run-session /usr/bin/niri --session
 fi

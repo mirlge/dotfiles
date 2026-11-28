@@ -1,28 +1,28 @@
 #!/usr/bin/env bash
 start_polkitagent() {
-  systemctl --user start plasma-polkit-agent.service
+  /usr/lib/polkit-kde-authentication-agent-1 &
 }
 start_idle() {
-  uwsm app -- swayidle -w &
+  swayidle -w &
 }
 start_waypaper() {
-  uwsm app -- waypaper --restore --no-post-command &
+  waypaper --restore --no-post-command &
 }
 start_clipman() {
   wl-paste -t text --watch "$(dirname "$0")/clipman-keepassxc.sh" &
 }
 start_quickshell() {
-  uwsm app -- qs -nc mirge &
+  qs -nc mirge &
 }
 start_osd() {
-  uwsm app -- swayosd-server &
+  swayosd-server &
 }
 start_batsignal() {
-  systemctl --user start batsignal.service
+  batsignal &
 }
 start_launcher() {
-  uwsm app -- elephant &
-  uwsm app -- walker --gapplication-service &
+  elephant &
+  walker --gapplication-service &
 }
 
 start_all() {

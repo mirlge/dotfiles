@@ -4,36 +4,33 @@
 
 # Other generation files to import. (Example: intensive_apps -> ~/.config/rebos/imports/intensive_apps.toml)
 imports = [
-  "chaotic_aur",
+  #"chaotic_aur",
 ]
 
-# Packages to be installed via Arch Linux's pacman.
-[managers.pacman]
+# Packages to be installed via Chimera Linux's APK.
+[managers.apk]
 items = [
-  "base-devel",
   "git",
   "git-branchless",
   "flatpak",
+  "pipx",
   "limine",
-  "apparmor",
-  "usbguard",
-  "uwsm",
+  #"apparmor", # Not available
+  #"usbguard", # Not available
   "keyd",
 
   "bluez",
-  "bluez-utils",
   "blueman",
 
   "wireplumber",
-  "pipewire-audio",
-  "pipewire-pulse",
   "pipewire-alsa",
   "pipewire-jack",
 
   "niri",
+  "gnome-control-center",
   "swaylock",
   "swayidle",
-  "polkit-kde-agent",
+  "polkit-kde-agent-1",
 
   "xdg-desktop-portal-gtk",
   "xdg-desktop-portal-gnome",
@@ -42,24 +39,28 @@ items = [
   "awww",
   "quickshell",
   "upower",
-  "swayosd",
+  "brightnessctl",
+  #"swayosd",          # Not available
   "rofi",
   "wl-clipboard",
-  "batsignal",
+  #"batsignal",        # Not available
   "playerctl",
-  "nwg-displays",
-  "ttf-jetbrains-mono-nerd",
-  "ttf-nerd-fonts-symbols-mono",
-  "noto-fonts",
-  "noto-fonts-cjk",
-  "noto-fonts-emoji",
-  "ghostty",
-  "ghostty-nautilus",
+  "dex",
+  #"nwg-displays",     # Not available
+  "fonts-nerd-jetbrains-mono",
+  "fonts-nerd-symbols-only",
+  "fonts-noto",
+  "fonts-noto-sans-cjk",
+  "fonts-noto-serif-cjk",
+  "fonts-noto-emoji-ttf",
+  #"ghostty",          # Not available
+  #"ghostty-nautilus", # Not available
+  "kitty",
   "nautilus",
 
   "networkmanager",
+  "dnsmasq",
   "network-manager-applet",
-  "nm-connection-editor",
 
   "zsh",
   "eza",
@@ -67,55 +68,65 @@ items = [
   "tmux",
   "bat",
   "zoxide",
-  "pfetch-rs",
+  #"pfetch-rs", # Not available
 
   "neovim",
   "fd",
   "ripgrep",
   "luarocks",
+  "lua5.1",
+  "lua5.1-devel",
   "tree-sitter-cli",
-  "npm",
+  "nodejs",
   "go",
 
-  "adw-gtk-theme",
-  "qt5ct",
+  "adw-gtk3",
+  #"qt5ct",   # Not available
   "qt6ct",
   "breeze",
-  "breeze5",
+  #"breeze5", # Not available
 
   "udiskie",
   "gammastep",
+  "geoclue",
   "nwg-look",
-  "archlinux-contrib",
-  "reflector",
   "aria2",
   "curl",
   "wget",
-  "gnome-online-accounts-gtk",
+  #"gnome-online-accounts-gtk", # Not available
   "btop",
   "nvtop",
-  "oo7",
-  "gcr-4",
+  #"oo7",                       # Not available
+  "gnome-keyring",
+  "gcr",
+  "pinentry-gnome3-default",
   "libnotify",
-  "xorg-xeyes",
-]
+  "xeyes",
+  "librewolf",
+  "pkgconf",
+  "python-devel",
+  "psmisc",
 
-# Packages to be installed from the AUR
-[managers.aur]
-items = [
-  "iris-colors",
-  "bzmenu",
+  #"iris-colors",     # Not available
+  #"bzmenu",          # Not available
   "iwmenu",
-  "pwmenu-git",
-  "kora-icon-theme",
-  "elephant-all",
-  "walker-bin",
-  "waypaper",
+  #"pwmenu",          # Not available
+  #"kora-icon-theme", # Not available
+  #"elephant-all",    # Not available
+  #"walker-bin",      # Not available
+  #"waypaper",        # Not available
   "wl-kbptr",
   "wlr-which-key",
-  "sesh-bin",
-  "bemoji",
-  "qml-niri",
+  #"sesh-bin",        # Not available
+  #"bemoji",          # Not available
+  #"qml-niri",        # Not available
+
+  "bibata-cursor",
+  #"ttf-ms-fonts",           # Not available
+  #"limine-mkinitcpio-hook", # Not available
+  #"limine-snapper-sync",    # Not available
+  "cliphist",
+  "wlogout",
 ]
 
 # Packages to be installed via Flatpak.
@@ -127,4 +138,17 @@ items = [
   "io.github.arijanj.Mimic",
   "io.github.flattool.Ignition",
   "org.localsend.localsend_app",
+]
+
+# Packages to be installed via pipx.
+[managers.pipx]
+items = [
+    "pywalfox",
+    "waypaper",
+]
+
+# Crates to be installed via Cargo.
+[managers.cargo]
+items = [
+    "pfetch",
 ]

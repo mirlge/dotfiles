@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 stop_polkitagent() {
-  systemctl --user stop plasma-polkit-agent.service
+  killall polkit-kde-authentication-agent-1
 }
 stop_idle() {
   killall swayidle
@@ -18,7 +18,7 @@ stop_osd() {
   killall swayosd-server
 }
 stop_batsignal() {
-  systemctl --user stop batsignal.service
+  killall batsignal
 }
 stop_launcher() {
   killall elephant
