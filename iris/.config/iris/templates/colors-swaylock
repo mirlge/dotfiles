@@ -1,16 +1,34 @@
 color={bg}
+
+# Highlight segments
 bs-hl-color={red}
 caps-lock-bs-hl-color={red}
 caps-lock-key-hl-color={red}
-inside-color={surface}
-ring-color={surface}
-inside-clear-color={yellow}
-ring-clear-color={yellow}
-inside-ver-color={accent}
-ring-ver-color={accent}
-inside-wrong-color={red}
-ring-wrong-color={red}
 key-hl-color={accent}
+separator-color={bg}
+
+# Inner circle
+inside-color={surface}
+inside-clear-color={yellow}
+inside-ver-color={accent}
+inside-wrong-color={red}
+
+# Outer ring
+ring-color={surface}
+ring-clear-color={yellow}
+ring-ver-color={accent}
+ring-wrong-color={red}
+
+# Keyboard layout
 layout-bg-color={surface}
+layout-border-color={surface}
+layout-text-color={fg}
+
+# Text
 text-color={fg}
+text-clear-color={bg}
+text-caps-lock-color={yellow}
+text-ver-color={bg}
+text-wrong-color={bg}
+
 line-color={bg}
