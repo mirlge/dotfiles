@@ -16,13 +16,15 @@ Singleton {
     bodyMarkupSupported: true
     imageSupported: true
     onNotification: n => {
-      history.insert(0, {
-        notification: n,
-        time: Qt.formatDateTime(new Date(), "HH:mm"),
-        expired: Config.controlsOpen
-      })
+      if (!(Config.controlsOpen && n.transient)) {
+        history.insert(0, {
+          notification: n,
+          time: Qt.formatDateTime(new Date(), "HH:mm"),
+          expired: Config.controlsOpen
+        })
 
-      n.tracked = true
+        n.tracked = true
+      }
     }
   }
 
