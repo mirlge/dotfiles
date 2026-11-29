@@ -31,4 +31,9 @@ text-caps-lock-color={yellow}
 text-ver-color={bg}
 text-wrong-color={bg}
 
+# Line between segments
 line-color={bg}
+line-clear-color={bg}
+line-caps-lock-color={bg}
+line-ver-color={bg}
+line-wrong-color={bg}
