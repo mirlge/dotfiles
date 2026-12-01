@@ -80,6 +80,7 @@ items = [
   "nodejs",
   "go",
   "libgcc-chimera",
+  "rust-src",
 
   "adw-gtk3",
   #"qt5ct",   # Not available
