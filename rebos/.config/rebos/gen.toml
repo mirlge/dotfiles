@@ -79,6 +79,7 @@ items = [
   "tree-sitter-cli",
   "nodejs",
   "go",
+  "libgcc-chimera",
 
   "adw-gtk3",
   #"qt5ct",   # Not available
