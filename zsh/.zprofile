@@ -37,5 +37,5 @@ esac
 # pnpm end
 
 if [[ "$TERM" == "linux" && "$TTY" == /dev/tty1 ]]; then
-	exec /usr/bin/dbus-run-session /usr/bin/niri --session
+	exec /usr/bin/niri --session
 fi
