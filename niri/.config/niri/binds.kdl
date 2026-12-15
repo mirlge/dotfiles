@@ -5,7 +5,7 @@ binds {
     Mod+Return hotkey-overlay-title="Open a Terminal: ghostty" { spawn "kitty"; }
     Mod+B hotkey-overlay-title="Open a Browser: Zen" { spawn "librewolf"; }
     Mod+V hotkey-overlay-title="Clipboard history" { spawn "clipman" "pick" "--tool=rofi"; }
-    Mod+N hotkey-overlay-title="Open Control Center" { spawn "qs" "-c" "mirge" "ipc" "call" "controls" "toggle"; }
+    Mod+N hotkey-overlay-title="Toggle Control Center" { spawn "qs" "-c" "mirge" "ipc" "call" "controls" "toggle"; }
     Mod+S hotkey-overlay-title="Connectivity..." { spawn "wlr-which-key" "-k" "s"; }
     Mod+C hotkey-overlay-title="Warp mouse cursor..." { spawn "wlr-which-key" "-k" "c"; }
 
