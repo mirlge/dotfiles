@@ -11,7 +11,7 @@ binds {
 
     // Launcher keybinds
     Mod+D hotkey-overlay-title="Run an Application: rofi combi" { spawn "rofi" "-show" "combi"; }
-    Mod+R hotkey-overlay-title="Run an Application: rofi drun" { spawn "rofi" "-show" "drun"; }
+    Mod+R hotkey-overlay-title="Toggle Launcher" { spawn "qs" "-c" "mirge" "ipc" "call" "launcher" "toggle"; }
 
     // Compositor keybinds
     Mod+Ctrl+Q hotkey-overlay-title="Exit niri" { quit; }
