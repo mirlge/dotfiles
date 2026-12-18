@@ -6,6 +6,7 @@ TextField {
   color: Theme.fg
   selectionColor: Theme.accent
   selectedTextColor: Theme.bg
+  placeholderTextColor: Theme.dim
   focus: true
 
   font {
