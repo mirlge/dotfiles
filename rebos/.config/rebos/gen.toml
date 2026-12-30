@@ -109,6 +109,8 @@ items = [
   "pkgconf",
   "python-devel",
   "psmisc",
+  "loupe",
+  "clapper",
 
   #"iris-colors",     # Not available
   #"bzmenu",          # Not available
