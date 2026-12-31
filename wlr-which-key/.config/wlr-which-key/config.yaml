@@ -66,6 +66,10 @@ menu:
         desc: Polkit agent
         cmd: niri msg action spawn -- ~/.config/niri/scripts/restart_shell.sh polkitagent
 
+      - key: "g"
+        desc: GCR SSH agent
+        cmd: niri msg action spawn -- ~/.config/niri/scripts/restart_shell.sh gcr
+
       - key: "w"
         desc: Wallpaper daemon (Waypaper)
         cmd: niri msg action spawn -- ~/.config/niri/scripts/restart_shell.sh waypaper

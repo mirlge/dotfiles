@@ -2,6 +2,9 @@
 stop_polkitagent() {
   killall polkit-kde-authentication-agent-1
 }
+stop_gcr() {
+  killall gcr-ssh-agent
+}
 stop_idle() {
   killall swayidle
 }
@@ -27,6 +30,7 @@ stop_launcher() {
 
 stop_all() {
   stop_polkitagent
+  stop_gcr
   stop_idle
   [ -z "$KEEP_WAYPAPER" ] && stop_waypaper
   stop_clipman

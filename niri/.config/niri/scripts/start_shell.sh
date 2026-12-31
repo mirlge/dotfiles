@@ -2,6 +2,10 @@
 start_polkitagent() {
   /usr/lib/polkit-kde-authentication-agent-1 &
 }
+start_gcr() {
+  mkdir -v "$XDG_RUNTIME_DIR/gcr"
+  /usr/lib/gcr-ssh-agent --base-dir "$XDG_RUNTIME_DIR/gcr" &
+}
 start_idle() {
   swayidle -w &
 }
@@ -27,6 +31,7 @@ start_launcher() {
 
 start_all() {
   start_polkitagent
+  start_gcr
   start_idle
   [ -z "$KEEP_WAYPAPER" ] && start_waypaper
   start_clipman
