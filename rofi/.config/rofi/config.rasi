@@ -1,6 +1,6 @@
 configuration {
 /*	modes: "window,drun,run,ssh";*/
-	modes: "window,drun,run,ssh,combi";
+	modes: "window,drun,run,ssh,combi,clipboard:~/.config/rofi/cliphist-rofi";
 /*	font: "mono 12";*/
 	font: "JetBrainsMono Nerd Font Mono 11";
 /*	location: 0;*/
